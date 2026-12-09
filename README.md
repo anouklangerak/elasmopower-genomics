@@ -2,7 +2,7 @@
 
 Custom scripts used in:
 
-> Langerak A, Megens H-J, Winter HV, Greenway E, Nijland R, Hermans A (2026). *Endangered, but not (yet) in their genes: comparative population genomics of tope and spurdog in the North Sea and English Channel.* [journal, DOI when available]
+> Langerak A, Megens H-J, Winter HV, Greenway E, Nijland R, Hermans A (2027). *Endangered, but not (yet) in their genes: comparative population genomics of tope and spurdog in the North Sea and English Channel.* [journal, DOI when available]
 
 Whole-genome resequencing data (20 tope, *Galeorhinus galeus*; 20 spurdog, *Squalus acanthias*) are available from the European Nucleotide Archive under study accessions **PRJEB131771** (tope) and **PRJEB131772** (spurdog).
 
