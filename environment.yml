@@ -1,0 +1,19 @@
+name: elasmopower
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10.19
+  - numpy=2.2.6
+  - matplotlib=3.10.9
+  - bcftools=1.23
+  - samtools=1.23
+  - htslib=1.23
+  - mosdepth=0.3.13
+  - bedtools=2.31.1
+  - plink=1.90b7.7
+  - plink2=2.0.0a.6.9
+  - gatk4=4.6.2.0
+  - pip
+  - pip:
+      - pandas==2.3.3
