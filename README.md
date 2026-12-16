@@ -8,6 +8,10 @@ Whole-genome resequencing data (20 tope, *Galeorhinus galeus*; 20 spurdog, *Squa
 
 Standard tools (BWA-MEM, SAMtools, GATK, BCFtools, PLINK, IBDseq, GONE, PSMC) were run with the settings given in the Methods of the paper. This repository contains the custom scripts referred to in the Methods.
 
+Dataset A refers to Gg:A or Sa:A
+Dataset B refers to Gg:B or Sa:B
+Dataset C refers to Gg:C or Sa:C
+
 ## Scripts
 
 | Script | Methods section | What it does |
